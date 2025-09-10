@@ -8,7 +8,7 @@ const Navbar = () => {
       <header>
   <div className="logo">
     <h1 className="logo-text">
-      <span>Awa</span>Inspires
+      <Link to="/"><span>Awa</span>Inspires</Link>
     </h1>
   </div>
   <i className="fa fa-bars menu-toggle" />
@@ -40,11 +40,7 @@ const Navbar = () => {
         <li>
           <Link to="">Dashboard</Link>
         </li>
-        <li>
-          <Link to="" className="logout">
-            Log out
-          </Link>
-        </li>
+       
       </ul>
     </li>
   </ul>

@@ -1,47 +1,13 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import Register from '../Pages/Register'
+import Navbar from '../Components/Navbar'
 
 
 const LoginForm = () => {
   return (
    <>
- <header>
-  <div className="logo">
-    <h1 className="logo-text">
-      <span>Awa</span>Inspires
-    </h1>
-  </div>
-  <i className="fa fa-bars menu-toggle" />
-  <ul className="nav">
-    <li>
-      <a href="">Home</a>
-    </li>
-    <li>
-      <a href="">About</a>
-    </li>
-    <li>
-      <a href="">Services</a>
-    </li>
-    <li>
-      <a href="">
-        <i className="fa fa-users" />
-        Awa Melvin
-        <i className="fa fa-chevron-down" style={{ fontSize: ".8em" }} />
-      </a>
-      <ul>
-        <li>
-          <a href="">Dashboard</a>
-        </li>
-        <li>
-          <a href="" className="logout">
-            Log out
-          </a>
-        </li>
-      </ul>
-    </li>
-  </ul>
-</header>
+     <Navbar/>
 <div className="auth-content">
   <form>
     <h2 className="form-title">Login</h2>
